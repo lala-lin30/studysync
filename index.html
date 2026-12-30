@@ -9,93 +9,128 @@
 </head>
 <body>
 
-  <div class="app">
-    <aside class="sidebar">
-      <h2 class="logo">Study<span>Sync</span></h2>
+<div class="app">
 
-      <p class="menu-title">MENU</p>
-      <nav>
-        <a href="#" class="active">⌂ Dashboard</a>
-        <a href="#">▤ My Planner</a>
-        <a href="#">◈ Subjects</a>
-        <a href="#">✎ Notes</a>
-        <a href="#">▣ Flashcards</a>
-        <a href="#">◷ Focus Timer</a>
-        <a href="#">◉ Progress</a>
-      </nav>
+  <aside class="sidebar">
+    <h2 class="logo">Study<span>Sync</span></h2>
+    <p class="menu-title">MENU</p>
 
-      <div class="sidebar-bottom">
-        <p>YOUR STUDY SPACE</p>
-        <h3>Stay consistent.</h3>
-        <span>Small steps count.</span>
+    <nav>
+      <a href="#" class="active">⌂ Dashboard</a>
+      <a href="#">▤ My Planner</a>
+      <a href="#">◈ Subjects</a>
+      <a href="#">✎ Notes</a>
+      <a href="#">▣ Flashcards</a>
+      <a href="#">◷ Focus Timer</a>
+      <a href="#">◉ Progress</a>
+    </nav>
+
+    <div class="sidebar-bottom">
+      <p>YOUR STUDY SPACE</p>
+      <h3>Stay consistent.</h3>
+      <span>Small steps count.</span>
+    </div>
+  </aside>
+
+  <main class="main-content">
+
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">YOUR PERSONAL STUDY SPACE</p>
+        <h1>Dashboard</h1>
       </div>
-    </aside>
+      <div class="profile">SS</div>
+    </header>
 
-    <main class="main-content">
-      <header class="topbar">
-        <div>
-          <p class="eyebrow">YOUR PERSONAL STUDY SPACE</p>
-          <h1>Dashboard</h1>
-        </div>
-        <div class="profile">SS</div>
-      </header>
+    <section class="welcome">
+      <div>
+        <p class="eyebrow">WELCOME BACK</p>
+        <h2>Ready to make progress?</h2>
+        <p>Plan your day, focus on your goals and keep learning.</p>
+      </div>
+      <div class="welcome-icon">✦</div>
+    </section>
 
-      <section class="welcome">
-        <div>
-          <p class="eyebrow">WELCOME BACK</p>
-          <h2>Ready to make progress?</h2>
-          <p>Plan your day, focus on your goals and keep learning.</p>
-        </div>
-        <div class="welcome-icon">✦</div>
-      </section>
+    <section class="stats">
 
-      <section class="stats">
-        <div class="stat-card">
-          <p>Study time</p>
-          <h2>0 hrs</h2>
-          <span>Keep going!</span>
-        </div>
-        <div class="stat-card">
-          <p>Tasks completed</p>
-          <h2>0</h2>
-          <span>One step at a time</span>
-        </div>
-        <div class="stat-card">
-          <p>Study streak</p>
-          <h2>0 days</h2>
-          <span>Start today</span>
-        </div>
-      </section>
+      <div class="stat-card">
+        <p>Study time</p>
+        <h2 id="studyTime">0 hrs</h2>
+        <span>Keep going!</span>
+      </div>
 
-      <section class="content-grid">
-        <div class="panel">
-          <div class="panel-heading">
-            <h3>Today's tasks</h3>
-            <a href="#">View all</a>
+      <div class="stat-card">
+        <p>Tasks completed</p>
+        <h2 id="completedCount">0</h2>
+        <span>One step at a time</span>
+      </div>
+
+      <div class="stat-card">
+        <p>Study streak</p>
+        <h2>0 days</h2>
+        <span>Start today</span>
+      </div>
+
+    </section>
+
+    <section class="content-grid">
+
+      <div class="panel">
+
+        <div class="panel-heading">
+          <h3>Today's tasks</h3>
+          <span>My study list</span>
+        </div>
+
+        <form id="taskForm">
+          <input
+            type="text"
+            id="taskInput"
+            placeholder="What do you need to study?"
+            required
+          >
+          <button type="submit">+ Add task</button>
+        </form>
+
+        <div id="taskList"></div>
+
+      </div>
+
+      <div class="panel">
+
+        <div class="panel-heading">
+          <h3>Quick focus</h3>
+        </div>
+
+        <div class="focus-preview">
+
+          <div class="timer-circle" id="timerDisplay">
+            25:00
           </div>
-          <div class="empty-state">
-            <span>✧</span>
-            <p>No tasks added yet.</p>
-            <small>Your study plans will appear here.</small>
-          </div>
+
+          <p>Time to concentrate.</p>
+
+          <button id="startTimer" type="button">
+            Start focus
+          </button>
+
+          <button id="resetTimer" type="button">
+            Reset
+          </button>
+
         </div>
 
-        <div class="panel">
-          <div class="panel-heading">
-            <h3>Quick focus</h3>
-          </div>
-          <div class="focus-preview">
-            <div class="timer-circle">25:00</div>
-            <p>Time to concentrate.</p>
-            <button>Start focus</button>
-          </div>
-        </div>
-      </section>
+      </div>
 
-      <footer>StudySync · Your progress, your pace.</footer>
-    </main>
-  </div>
+    </section>
 
-  <script src="app.js"></script>
+    <footer>StudySync · Your progress, your pace.</footer>
+
+  </main>
+
+</div>
+
+<script src="app.js"></script>
 </body>
 </html>
+
