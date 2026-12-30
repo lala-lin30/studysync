@@ -326,3 +326,155 @@ footer {
     font-size: 20px;
   }
 }
+
+/* ===== STUDYSYNC TASK DESIGN ===== */
+
+#taskForm {
+  display: flex;
+  gap: 12px;
+  margin: 22px 0;
+  width: 100%;
+}
+
+#taskInput {
+  flex: 1;
+  min-width: 0;
+  padding: 15px 17px;
+  background: #21151f;
+  color: #f5eaf1;
+  border: 1px solid #563044;
+  border-radius: 13px;
+  outline: none;
+  font-size: 14px;
+  transition: 0.25s ease;
+}
+
+#taskInput::placeholder {
+  color: #a18a98;
+}
+
+#taskInput:focus {
+  border-color: #b34d75;
+  box-shadow: 0 0 0 3px rgba(179, 77, 117, 0.13);
+}
+
+#taskForm button {
+  padding: 13px 18px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #963b60, #68243f);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+#taskForm button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 18px rgba(150, 59, 96, 0.25);
+}
+
+/* Individual task */
+
+#taskList {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 15px 16px;
+  background: #211720;
+  border: 1px solid #392633;
+  border-radius: 13px;
+  transition: 0.25s ease;
+}
+
+.task-item:hover {
+  border-color: #81415f;
+  background: #291b27;
+}
+
+.task-item label {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  flex: 1;
+  min-width: 0;
+  color: #eee1e9;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* Custom checkbox */
+
+.task-item input[type="checkbox"] {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 21px;
+  height: 21px;
+  min-width: 21px;
+  border: 2px solid #87516c;
+  border-radius: 7px;
+  background: #21151f;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  transition: 0.2s ease;
+}
+
+.task-item input[type="checkbox"]:checked {
+  background: #a3476e;
+  border-color: #a3476e;
+}
+
+.task-item input[type="checkbox"]:checked::after {
+  content: "✓";
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.task-item .completed {
+  color: #927d8b;
+  text-decoration: line-through;
+}
+
+/* Delete button */
+
+.task-item > button {
+  width: 32px;
+  height: 32px;
+  border: 1px solid #593247;
+  border-radius: 9px;
+  background: #321d2c;
+  color: #d58ba9;
+  font-size: 19px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.task-item > button:hover {
+  background: #71334f;
+  color: white;
+}
+
+/* Reset button */
+
+#resetTimer {
+  margin-left: 8px;
+  padding: 11px 17px;
+  border: 1px solid #63364e;
+  border-radius: 11px;
+  background: #291a26;
+  color: #e9c5d6;
+  cursor: pointer;
+}
+
+#resetTimer:hover {
+  background: #48253a;
+}
