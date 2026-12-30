@@ -9,167 +9,191 @@
 </head>
 
 <body>
-  <div class="app">
+<div class="app">
 
-    <aside class="sidebar">
-      <h2 class="logo">Study<span>Sync</span></h2>
-      <p class="menu-title">MENU</p>
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
 
-      <nav>
-        <a href="#lal">✧ Lal AI</a>
-        <a href="#" class="active">⌂ Dashboard</a>
-        <a href="#">▤ My Planner</a>
-        <a href="#">◈ Subjects</a>
-        <a href="#">✎ Notes</a>
-        <a href="#">▣ Flashcards</a>
-        <a href="#">◷ Focus Timer</a>
-        <a href="#">◉ Progress</a>
-      </nav>
+    <h2 class="logo">Study<span>Sync</span></h2>
+    <p class="menu-title">MENU</p>
 
-      <div class="sidebar-bottom">
-        <p>YOUR STUDY SPACE</p>
-        <h3>Stay consistent.</h3>
-        <span>Small steps count.</span>
-      </div>
-    </aside>
+    <nav>
+      <a href="#" class="active">⌂ Dashboard</a>
+      <a href="#">▤ My Planner</a>
+      <a href="#">◈ Subjects</a>
+      <a href="#">✎ Notes</a>
+      <a href="#">▣ Flashcards</a>
+      <a href="#">◷ Focus Timer</a>
+      <a href="#">◉ Progress</a>
+      <a href="#lal">✧ Lal AI</a>
+    </nav>
 
-    <main class="main-content">
-
-      <header class="topbar">
-        <div>
-          <p class="eyebrow">YOUR PERSONAL STUDY SPACE</p>
-          <h1>Dashboard</h1>
-        </div>
-        <div class="profile">SS</div>
-      </header>
-
-      <section class="welcome">
-        <div>
-          <p class="eyebrow">WELCOME BACK</p>
-          <h2>Ready to make progress?</h2>
-          <p>Plan your day, focus on your goals and keep learning.</p>
-        </div>
-        <div class="welcome-icon">✦</div>
-      </section>
-
-      <section class="stats">
-
-        <div class="stat-card">
-          <p>Study time</p>
-          <h2 id="studyTime">0 hrs</h2>
-          <span>Keep going!</span>
-        </div>
-
-        <div class="stat-card">
-          <p>Tasks completed</p>
-          <h2 id="completedCount">0</h2>
-          <span>One step at a time</span>
-        </div>
-
-        <div class="stat-card">
-          <p>Study streak</p>
-          <h2>0 days</h2>
-          <span>Start today</span>
-        </div>
-
-      </section>
-
-      <section class="content-grid">
-
-        <div class="panel">
-          <div class="panel-heading">
-            <h3>Today's tasks</h3>
-            <span>My study list</span>
-          </div>
-
-          <form id="taskForm">
-            <input
-              type="text"
-              id="taskInput"
-              placeholder="What do you need to study?"
-              required
-            >
-            <button type="submit">+ Add task</button>
-          </form>
-
-          <div id="taskList"></div>
-        </div>
-
-        <div class="panel">
-          <div class="panel-heading">
-            <h3>Quick focus</h3>
-          </div>
-
-          <div class="focus-preview">
-            <div class="timer-circle" id="timerDisplay">
-              25:00
-            </div>
-
-            <p>Time to concentrate.</p>
-
-            <button id="startTimer" type="button">
-              Start focus
-            </button>
-
-            <button id="resetTimer" type="button">
-              Reset
-            </button>
-          </div>
-        </div>
-
-      </section>
-
-<!-- LAL AI CHAT SECTION -->
-
-<section class="panel lal-section" id="lal">
-
-  <div class="lal-header">
-    <div class="lal-avatar">✧</div>
-    <div>
-      <h2>Lal AI</h2>
-      <p>Your personal study assistant</p>
-    </div>
-    <span class="lal-status">● Ready</span>
-  </div>
-
-  <div class="lal-chat" id="lalChat">
-
-    <div class="lal-message bot-message">
-      <div class="message-avatar">✧</div>
-      <div class="message-content">
-        Hey! I'm Lal, your StudySync assistant.
-        <br><br>
-        Need help with Maths, Science, SST or anything else?
-        Let's figure it out together!
-      </div>
+    <div class="sidebar-bottom">
+      <p>YOUR STUDY SPACE</p>
+      <h3>Stay consistent.</h3>
+      <span>Small steps count.</span>
     </div>
 
-  </div>
+  </aside>
 
-  <form class="lal-input-area" id="lalForm">
-    <input
-      type="text"
-      id="lalInput"
-      placeholder="Ask Lal anything..."
-      autocomplete="off"
-      required
-    >
-    <button type="submit" id="lalSend">➤</button>
-  </form>
+  <!-- MAIN CONTENT -->
+  <main class="main-content">
 
-  <p class="lal-disclaimer">
-    Lal AI · Your learning companion
-  </p>
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">YOUR PERSONAL STUDY SPACE</p>
+        <h1>Dashboard</h1>
+      </div>
+      <div class="profile">SS</div>
+    </header>
 
-</section>
+    <!-- WELCOME -->
+    <section class="welcome">
+      <div>
+        <p class="eyebrow">WELCOME BACK</p>
+        <h2>Ready to make progress?</h2>
+        <p>Plan your day, focus on your goals and keep learning.</p>
+      </div>
+      <div class="welcome-icon">✦</div>
+    </section>
 
-      <footer>StudySync · Your progress, your pace.</footer>
+    <!-- STATISTICS -->
+    <section class="stats">
 
-    </main>
-  </div>
+      <div class="stat-card">
+        <p>Study time</p>
+        <h2 id="studyTime">0 hrs</h2>
+        <span>Keep going!</span>
+      </div>
 
-  <script src="app.js"></script>
+      <div class="stat-card">
+        <p>Tasks completed</p>
+        <h2 id="completedCount">0</h2>
+        <span>One step at a time</span>
+      </div>
+
+      <div class="stat-card">
+        <p>Study streak</p>
+        <h2>0 days</h2>
+        <span>Start today</span>
+      </div>
+
+    </section>
+
+    <!-- TASKS AND TIMER -->
+    <section class="content-grid">
+
+      <div class="panel">
+
+        <div class="panel-heading">
+          <h3>Today's tasks</h3>
+          <span>My study list</span>
+        </div>
+
+        <form id="taskForm">
+          <input
+            type="text"
+            id="taskInput"
+            placeholder="What do you need to study?"
+            required
+          >
+          <button type="submit">+ Add task</button>
+        </form>
+
+        <div id="taskList"></div>
+
+      </div>
+
+      <div class="panel">
+
+        <div class="panel-heading">
+          <h3>Quick focus</h3>
+        </div>
+
+        <div class="focus-preview">
+
+          <div class="timer-circle" id="timerDisplay">
+            25:00
+          </div>
+
+          <p>Time to concentrate.</p>
+
+          <button id="startTimer" type="button">
+            Start focus
+          </button>
+
+          <button id="resetTimer" type="button">
+            Reset
+          </button>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- LAL AI -->
+    <section class="panel lal-section" id="lal">
+
+      <div class="lal-header">
+
+        <div class="lal-avatar">✧</div>
+
+        <div>
+          <h2>Lal AI</h2>
+          <p>Your personal study assistant</p>
+        </div>
+
+        <span class="lal-status">● Ready</span>
+
+      </div>
+
+      <div class="lal-chat" id="lalChat">
+
+        <div class="lal-message bot-message">
+
+          <div class="message-avatar">✧</div>
+
+          <div class="message-content">
+            Hey! I'm Lal, your StudySync assistant.
+            <br><br>
+            Need help with Maths, Science, SST or anything else?
+            Let's figure it out together!
+          </div>
+
+        </div>
+
+      </div>
+
+      <form class="lal-input-area" id="lalForm">
+
+        <input
+          type="text"
+          id="lalInput"
+          placeholder="Ask Lal anything..."
+          autocomplete="off"
+          required
+        >
+
+        <button type="submit" id="lalSend">➤</button>
+
+      </form>
+
+      <p class="lal-disclaimer">
+        Lal AI · Your learning companion
+      </p>
+
+    </section>
+
+    <footer>StudySync · Your progress, your pace.</footer>
+
+  </main>
+
+</div>
+
+<script src="app.js"></script>
 </body>
 </html>
+
 
 
